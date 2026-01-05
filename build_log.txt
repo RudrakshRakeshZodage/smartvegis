@@ -1,0 +1,55 @@
+'crumb' is not recognized as an internal or external command,
+operable program or batch file.
+'crumb' is not recognized as an internal or external command,
+operable program or batch file.
+Launching lib\main.dart on V2338 in debug mode...
+Running Gradle task 'assembleDebug'...                          
+lib/models/user_model.dart:25:10: Error: 'address' isn't an instance field of this class.
+    this.address,
+         ^^^^^^^
+lib/models/user_model.dart:26:10: Error: 'categories' isn't an instance field of this class.
+    this.categories = const [],
+         ^^^^^^^^^^
+lib/models/user_model.dart:42:18: Error: The getter 'address' isn't defined for the type 'UserModel'.
+ - 'UserModel' is from 'package:smartvegis/models/user_model.dart' ('lib/models/user_model.dart').
+Try correcting the name to the name of an existing getter, or defining a getter or field named 'address'.
+      'address': address,
+                 ^^^^^^^
+lib/models/user_model.dart:43:21: Error: The getter 'categories' isn't defined for the type 'UserModel'.
+ - 'UserModel' is from 'package:smartvegis/models/user_model.dart' ('lib/models/user_model.dart').
+Try correcting the name to the name of an existing getter, or defining a getter or field named 'categories'.
+      'categories': categories,
+                    ^^^^^^^^^^
+lib/screens/user/nearby_markets_view.dart:238:53: Error: The getter 'categories' isn't defined for the type 'UserModel'.
+ - 'UserModel' is from 'package:smartvegis/models/user_model.dart' ('lib/models/user_model.dart').
+Try correcting the name to the name of an existing getter, or defining a getter or field named 'categories'.
+                   List<String> vendorCats = vendor.categories;
+                                                    ^^^^^^^^^^
+lib/screens/user/nearby_markets_view.dart:370:66: Error: The getter 'address' isn't defined for the type 'UserModel'.
+ - 'UserModel' is from 'package:smartvegis/models/user_model.dart' ('lib/models/user_model.dart').
+Try correcting the name to the name of an existing getter, or defining a getter or field named 'address'.
+                                          Expanded(child: Text(v.address ?? "Location not set", style: TextStyle(fontSize: 13, color: Colors.grey[600]), maxLines: 1, overflow: TextOverflow.ellipsis)),
+                                                                 ^^^^^^^
+lib/screens/user/vendor_shop_screen.dart:54:42: Error: The getter 'address' isn't defined for the type 'UserModel'.
+ - 'UserModel' is from 'package:smartvegis/models/user_model.dart' ('lib/models/user_model.dart').
+Try correcting the name to the name of an existing getter, or defining a getter or field named 'address'.
+                      Text(widget.vendor.address ?? "Location not set", style: const TextStyle(color: Colors.white70, fontSize: 12)),
+                                         ^^^^^^^
+Target kernel_snapshot_program failed: Exception
+
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':app:compileFlutterBuildDebug'.
+> Process 'command 'D:\flutter\flutter\bin\flutter.bat'' finished with non-zero exit value 1
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --info or --debug option to get more log output.
+> Run with --scan to get full insights.
+> Get more help at https://help.gradle.org.
+
+BUILD FAILED in 4s
+Running Gradle task 'assembleDebug'...                              4.2s
+Error: Gradle task assembleDebug failed with exit code 1
